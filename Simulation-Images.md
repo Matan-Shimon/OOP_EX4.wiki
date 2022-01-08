@@ -1,0 +1,1 @@
+![](https://github.com/Matan-Shimon/OOP_EX4/blob/main/Images/simulation.PNG)
